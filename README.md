@@ -1,2 +1,8 @@
-# quiz-app
-Timed web development quiz with instant feedback, score tracking and a saved best score. Built with React, Tailwind CSS and Vite.
+# Quiz App
+
+Timed web development quiz with score and saved best score. React and Tailwind CSS.
+
+## Run
+
+    npm install
+    npm run dev
